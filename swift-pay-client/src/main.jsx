@@ -8,7 +8,7 @@ const queryClient = new QueryClient();
 
 import "./index.css";
 import AuthProvider from "./authProvider/AuthProvider";
-import { appRouter } from "./Routes/Routes";
+import { appRouter } from "./routes/Routes";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
